@@ -5,7 +5,7 @@
  */
 window.siteData = {
   ui: { faqEyebrow: 'FAQ / QUESTIONS FRÉQUENTES', faqTitle: 'Les questions\nqu’on se pose.', cycleLabel: 'CYCLE TERMINAL', literatureTag: 'LITTÉRATURE', filmTag: 'CINÉMA', themeCategories: ['LLCE · CULTURE & IMAGINAIRES', 'AMC · ÉCONOMIE, GÉOPOLITIQUE & SOCIÉTÉ'], updated: 'PROGRAMMES VÉRIFIÉS : DÉC. 2026', tableLabel: 'Comparatif LLCE et AMC', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu' },
-  nav: [{ label: 'Les spécialités', href: '#choisir' }, { label: 'Au programme', href: '#programme' }, { label: 'Après le bac', href: '#avenir' }],
+  nav: [{ label: 'Les spécialités', href: '#choisir' }, { label: 'Au programme', href: '#programme' }, { label: 'Après le bac', href: '#avenir' }, { label: 'Quiz', href: '#quiz' }],
   hero: {
     eyebrow: 'CAP SUR L’ANGLAIS', title: 'Deux spécialités.\nMille façons de découvrir le monde.',
     intro: 'Tu aimes l’anglais, mais tu hésites entre LLCE et AMC ? Explore leurs approches, leurs œuvres et leurs débouchés pour trouver celle qui te ressemble.',
